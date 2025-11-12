@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dashboard UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <i class='bx bxs-dashboard logo-icon'></i>
+                <h2 class="logo-text">Dashboard</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#dashboard" class="nav-link active"><i class='bx bx-grid-alt'></i> <span class="nav-text">Dashboard</span></a></li>
+                    <li><a href="#analytics" class="nav-link"><i class='bx bx-line-chart'></i> <span class="nav-text">Analytics</span></a></li>
+                    <li><a href="#users" class="nav-link"><i class='bx bx-user'></i> <span class="nav-text">Users</span></a></li>
+                    <li><a href="#sales" class="nav-link"><i class='bx bx-dollar-circle'></i> <span class="nav-text">Sales</span></a></li>
+                    <li><a href="#settings" class="nav-link"><i class='bx bx-cog'></i> <span class="nav-text">Settings</span></a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-toggle">
+                <i class='bx bx-chevron-left'></i>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="header">
+                <div class="menu-icon">
+                    <div class="menu-icon__line"></div>
+                    <div class="menu-icon__line"></div>
+                    <div class="menu-icon__line"></div>
+                </div>
+                <div class="header-search">
+                    <i class='bx bx-search'></i>
+                    <input type="text" placeholder="Search...">
+                </div>
+                <div class="header-user">
+                    <div class="user-profile">
+                        <i class='bx bx-user-circle'></i>
+                        <span>Welcome, User</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </div>
+                    <div class="user-dropdown">
+                        <ul>
+                            <li><a href="#">Profile</a></li>
+                            <li><a href="#">Settings</a></li>
+                            <li><a href="#">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+            <section class="content">
+                <div id="dashboard-content" class="content-section">
+                    <div class="cards">
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Users</h3>
+                                <p>1,234</p>
+                            </div>
+                            <i class='bx bx-user-plus card-icon'></i>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Sales</h3>
+                                <p>$56,789</p>
+                            </div>
+                            <i class='bx bx-dollar-circle card-icon'></i>
+                        </div>
+                        <div class="card">
+                            <div class="card-content">
+                                <h3>Revenue</h3>
+                                <p>$123,456</p>
+                            </div>
+                            <i class='bx bx-line-chart card-icon'></i>
+                        </div>
+                    </div>
+                </div>
+                <div id="analytics-content" class="content-section" style="display: none;">
+                    <h2>Analytics</h2>
+                    <p>Analytics content goes here.</p>
+                </div>
+                <div id="users-content" class="content-section" style="display: none;">
+                    <h2>Users</h2>
+                    <p>Users content goes here.</p>
+                </div>
+                <div id="sales-content" class="content-section" style="display: none;">
+                    <h2>Sales</h2>
+                    <p>Sales content goes here.</p>
+                </div>
+                <div id="settings-content" class="content-section" style="display: none;">
+                    <h2>Settings</h2>
+                    <p>Settings content goes here.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
